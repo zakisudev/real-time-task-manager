@@ -129,5 +129,5 @@ venv.bak/
 *.bak
 *.backup
 *.old
-config.bat
 node_modules
+config.bat
